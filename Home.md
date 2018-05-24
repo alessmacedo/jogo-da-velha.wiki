@@ -1,5 +1,24 @@
+# AngularJS
+AngularJS é um framework em javascript, de código aberto e que é mantido pelo Google. Seu objetivo é aumentar aplicativos que podem ser acessados por um navegador web e tem como padrão o MVVM (Model-View-View-Model), em um esforço para facilitar tanto o desenvolvimento quanto o teste dos aplicativos.
 
+O framework AngularJS funciona através da leitura de páginas HTML, que tem embutido nelas atributos adicionais personalizados em suas tags. Angular interpreta esses atributos como as diretivas para ligar partes de entrada ou saída de página para um modelo que é representado por variáveis em padrão ​​javaScript. Os valores dessas variáveis ​​javaScript podem ser configurados manualmente no código ou recuperado a partir de recursos JSON estáticos ou dinâmicos.
 
+O Angular JS disponibiliza recursos cmpletos para facilitar a criação de um aplicativo CRUD: 
+- Vinculação de dados, 
+- Diretrizes básicas de modelos, 
+- Validação de formulários, 
+- Roteamento, 
+- Romponentes reutilizáveis 
+- Injeção de dependência.
+
+Angular segue o padrão MVC da engenharia de Software e encoraja o baixo acoplamento entre apresentação, dados e componentes lógicos.
+
+## Motivação AngularJS
+O AngularJS surgiu a partir da necessidade de evolução dos frameworks de Javascript. O Javascript é uma linguagem de programação web frontend, isso é, programação ligada à interface com o usuário.
+
+Não é o primeiro framework popular que surgiu  neste sentido. Muitos outros são utilizados por desenvolvedores, a exemplo do jQuery, que é uma biblioteca que facilita o controle de elementos de uma página HTML, também chamado de DOM. Outros exemplos de frameworks de Javascript: Javascript MVC, Backbone.js, Knockout.
+
+Com o passar dos anos, tornou-se tendência que linguagem que é executada no lado do cliente (navegador) pudesse também ser executada no lado do servidor, gerando a plataforma NODE.JS (um interpretador de código JavaScript), hoje em dia mundialmente conhecida e utilizada.
 
 
 
