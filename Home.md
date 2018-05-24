@@ -20,8 +20,23 @@ Não é o primeiro framework popular que surgiu  neste sentido. Muitos outros s�
 
 Com o passar dos anos, tornou-se tendência que linguagem que é executada no lado do cliente (navegador) pudesse também ser executada no lado do servidor, gerando a plataforma NODE.JS (um interpretador de código JavaScript), hoje em dia mundialmente conhecida e utilizada.
 
+## Vantagens e Desvantagens
 
+### Vantagens:
+- Produtividade: desenvolvido para que necessite de menos código possível.
+- Foco no que importa: Angular é relativo a lógica de negócio, graças a estrutura direta e objetiva.
+- Fácil entendimento: é extremamente declarativo, sendo fácil entender o funcionamento das aplicações apenas lendo o HTML.
+- Componentização: Angular JS pode ser estilizado facilmente usando HTML e CSS, de forma independente de regra de negócio 
+  ou da lógica de comportamento da tela.
+- Testes Unitários: Criar e manter testes unitários para AngularJS é relativamente simples.
 
+## Desvantagens:
+- Não é a solução para todos os seus problemas
+- Aplicações que deve oferecer suporte a browsers desatualizados (IE 7,8), não devem utilizar Angular.
+- Ele é Flexível, e quando este elemento não esta acompanhando de uma padrão de organização previamente estabelecido, a 
+  flexibilidade se torna bagunça, e mais dor de cabeça.
+- O Angular compila todos os elementos do HTML antes de mostra-los no browser, exatamente tudo na aplicação é compilado, 
+  data-binding, directivas, etc… isso pode impactar no tempo de carregamento e no browser utilizado.
 
 ## Instalação e Configuração
 ### Visual Studio Code
@@ -40,20 +55,3 @@ Com o Node.JS instalado, temos à disposição o comando npm, necessário para i
 
 Essa instrução, normalmente, requer um bom tempo para que seja concluída, pois diversas bibliotecas do Node.JS serão obtidas através da internet. Concluída a instalação, o Angular CLI está à nossa disposição através do comando ng, que é um programa para ser executado a partir da linha de comando e para o qual podemos passar diversos parâmetros. É dessa forma que criamos um novo projeto em Angular, criamos artefatos, realizamos o build do projeto, entre outras opções.
 
-## Vantagens e Desvantagens
-
-### Vantagens:
-- Produtividade: desenvolvido para que necessite de menos código possível.
-- Foco no que importa: Angular é relativo a lógica de negócio, graças a estrutura direta e objetiva.
-- Fácil entendimento: é extremamente declarativo, sendo fácil entender o funcionamento das aplicações apenas lendo o HTML.
-- Componentização: Angular JS pode ser estilizado facilmente usando HTML e CSS, de forma independente de regra de negócio 
-  ou da lógica de comportamento da tela.
-- Testes Unitários: Criar e manter testes unitários para AngularJS é relativamente simples.
-
-## Desvantagens:
-- Não é a solução para todos os seus problemas
-- Aplicações que deve oferecer suporte a browsers desatualizados (IE 7,8), não devem utilizar Angular.
-- Ele é Flexível, e quando este elemento não esta acompanhando de uma padrão de organização previamente estabelecido, a 
-  flexibilidade se torna bagunça, e mais dor de cabeça.
-- O Angular compila todos os elementos do HTML antes de mostra-los no browser, exatamente tudo na aplicação é compilado, 
-  data-binding, directivas, etc… isso pode impactar no tempo de carregamento e no browser utilizado.
