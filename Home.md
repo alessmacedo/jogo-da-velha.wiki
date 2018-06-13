@@ -55,3 +55,5 @@ Com o Node.JS instalado, temos à disposição o comando npm, necessário para i
 
 Essa instrução, normalmente, requer um bom tempo para que seja concluída, pois diversas bibliotecas do Node.JS serão obtidas através da internet. Concluída a instalação, o Angular CLI está à nossa disposição através do comando ng, que é um programa para ser executado a partir da linha de comando e para o qual podemos passar diversos parâmetros. É dessa forma que criamos um novo projeto em Angular, criamos artefatos, realizamos o build do projeto, entre outras opções.
 
+### Video 
+https://www.youtube.com/channel/UCXxhzN7wIzEQ6X2J1D1so2g
