@@ -57,3 +57,5 @@ Essa instrução, normalmente, requer um bom tempo para que seja concluída, poi
 
 ### Canal
 https://www.youtube.com/channel/UCv8vVstERQ5q6c7HeMZKlxQ/videos?disable_polymer=1
+
+### Canal2 https://www.youtube.com/channel/UCXxhzN7wIzEQ6X2J1D1so2g
